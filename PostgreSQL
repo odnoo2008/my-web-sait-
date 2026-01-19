@@ -1,0 +1,3 @@
+CREATE DATABASE computer_repair;
+\c computer_repair
+-- schema.sql-г ажиллуул
